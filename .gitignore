@@ -1,0 +1,21 @@
+# Local configuration and secrets
+.env
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local SQLite database files
+*.db
+*.sqlite
+*.sqlite3
