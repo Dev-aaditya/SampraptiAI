@@ -39,9 +39,3 @@ Use language code `en` or `hi`; region is required and is stored as provided. M1
 python -m pytest
 ```
 
-## M1 assumptions
-
-- SQLite stores a versioned-by-schema JSON payload per session, with indexed identity and timestamps in table columns; no migrations are needed for this initial milestone.
-- `region` is required because the project brief says never to assume it. M1 stores it but does not map it to an Ayurvedic ritu.
-- New sessions begin in `INITIAL`. Safety screening and all subsequent workflow transitions are reserved for later milestones.
-- The database location is configurable through `SAMPRAPTIAI_DATABASE_PATH`; no `.env` loader is needed in M1 because the documented default works directly.
